@@ -1,0 +1,141 @@
+2026-05-10 14:06:04,137 | INFO | dashboard | Starting full credit card analytics pipeline.
+2026-05-10 14:06:04,138 | WARNING | data_ingestion | Kaggle credentials not found. Set KAGGLE_USERNAME/KAGGLE_KEY or ~/.kaggle/kaggle.json to enable download.
+2026-05-10 14:06:04,138 | WARNING | data_ingestion | Kaggle dataset unavailable. Creating schema-compatible synthetic data.
+2026-05-10 14:06:04,370 | INFO | data_ingestion | SQLite table credit_card_customers written to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/credit_card_customers.sqlite
+2026-05-10 14:06:04,395 | INFO | data_ingestion | Ingestion complete. Processed data saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/credit_card_customers_processed.csv
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Contacts_Count_12_mon has 1035 IQR outliers (10.22%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Avg_Open_To_Buy has 522 IQR outliers (5.15%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Total_Trans_Ct has 513 IQR outliers (5.07%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Total_Trans_Amt has 499 IQR outliers (4.93%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Credit_Limit has 483 IQR outliers (4.77%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Avg_Utilization_Ratio has 150 IQR outliers (1.48%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Total_Ct_Chng_Q4_Q1 has 76 IQR outliers (0.75%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Total_Amt_Chng_Q4_Q1 has 63 IQR outliers (0.62%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Customer_Age has 59 IQR outliers (0.58%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Months_on_book has 52 IQR outliers (0.51%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_1 has 41 IQR outliers (0.40%).
+2026-05-10 14:06:04,415 | INFO | data_quality | Outlier notice: Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_2 has 41 IQR outliers (0.40%).
+2026-05-10 14:06:04,419 | INFO | data_quality | Data quality report saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/data_quality_report.html
+2026-05-10 14:06:04,637 | INFO | eda | Customer segments saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/customer_segments.csv
+2026-05-10 14:06:05,776 | INFO | eda | EDA complete. Generated 4 plots.
+2026-05-10 14:06:05,912 | INFO | campaign_analysis | Campaign summary saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/campaign_performance_summary.csv
+2026-05-10 14:06:05,990 | INFO | opportunity_sizing | Opportunity sizing table saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/opportunity_sizing.csv
+2026-05-10 14:06:05,991 | INFO | dashboard | Full pipeline complete.
+2026-05-10 14:07:13,720 | INFO | __main__ | Starting full credit card analytics pipeline.
+2026-05-10 14:07:13,721 | INFO | data_ingestion | Using existing raw dataset at /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/raw/synthetic_credit_card_customers.csv
+2026-05-10 14:07:13,886 | INFO | data_ingestion | SQLite table credit_card_customers written to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/credit_card_customers.sqlite
+2026-05-10 14:07:13,913 | INFO | data_ingestion | Ingestion complete. Processed data saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/credit_card_customers_processed.csv
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Contacts_Count_12_mon has 1035 IQR outliers (10.22%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Avg_Open_To_Buy has 522 IQR outliers (5.15%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Total_Trans_Ct has 513 IQR outliers (5.07%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Total_Trans_Amt has 499 IQR outliers (4.93%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Credit_Limit has 483 IQR outliers (4.77%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Avg_Utilization_Ratio has 150 IQR outliers (1.48%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Total_Ct_Chng_Q4_Q1 has 76 IQR outliers (0.75%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Total_Amt_Chng_Q4_Q1 has 63 IQR outliers (0.62%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Customer_Age has 59 IQR outliers (0.58%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Months_on_book has 52 IQR outliers (0.51%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_1 has 41 IQR outliers (0.40%).
+2026-05-10 14:07:13,932 | INFO | data_quality | Outlier notice: Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_2 has 41 IQR outliers (0.40%).
+2026-05-10 14:07:13,936 | INFO | data_quality | Data quality report saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/data_quality_report.html
+2026-05-10 14:07:14,104 | INFO | eda | Customer segments saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/customer_segments.csv
+2026-05-10 14:07:15,313 | INFO | eda | EDA complete. Generated 4 plots.
+2026-05-10 14:07:15,448 | INFO | campaign_analysis | Campaign summary saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/campaign_performance_summary.csv
+2026-05-10 14:07:15,525 | INFO | opportunity_sizing | Opportunity sizing table saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/opportunity_sizing.csv
+2026-05-10 14:07:15,525 | INFO | __main__ | Full pipeline complete.
+2026-05-10 14:07:15,533 | INFO | dash.dash | Dash is running on http://127.0.0.1:8050/
+
+2026-05-10 14:07:15,537 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8050
+2026-05-10 14:07:15,537 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-05-10 14:07:36,280 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET / HTTP/1.1" 200 -
+2026-05-10 14:07:36,292 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/deps/polyfill@7.v2_18_2m1778436316.12.1.min.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,292 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/deps/react-dom@16.v2_18_2m1778436316.14.0.min.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,293 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/deps/prop-types@15.v2_18_2m1778436316.8.1.min.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,293 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/dcc/dash_core_components.v2_14_3m1778436316.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,294 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/deps/react@16.v2_18_2m1778436316.14.0.min.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,295 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v2_18_2m1778436316.min.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,295 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.v2_14_3m1778436316.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,296 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/html/dash_html_components.v2_0_20m1778436316.min.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,383 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-component-suites/dash/dash_table/bundle.v5_2_13m1778436316.js HTTP/1.1" 200 -
+2026-05-10 14:07:36,601 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-layout HTTP/1.1" 200 -
+2026-05-10 14:07:36,601 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:36] "GET /_dash-dependencies HTTP/1.1" 200 -
+2026-05-10 14:07:37,371 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:37] "GET /_dash-component-suites/dash/dcc/async-dropdown.js HTTP/1.1" 200 -
+2026-05-10 14:07:37,655 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:37] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:07:37,664 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:37] "GET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1" 200 -
+2026-05-10 14:07:37,668 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:37] "GET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1" 200 -
+2026-05-10 14:07:41,216 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:41] "GET / HTTP/1.1" 200 -
+2026-05-10 14:07:41,359 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:41] "GET /_dash-dependencies HTTP/1.1" 200 -
+2026-05-10 14:07:41,359 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:41] "GET /_dash-layout HTTP/1.1" 200 -
+2026-05-10 14:07:41,532 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:41] "[36mGET /_dash-component-suites/dash/dcc/async-dropdown.js HTTP/1.1[0m" 304 -
+2026-05-10 14:07:41,615 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:41] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:07:42,000 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:42] "[36mGET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1[0m" 304 -
+2026-05-10 14:07:42,004 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:42] "[36mGET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1[0m" 304 -
+2026-05-10 14:07:57,141 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:57] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:07:58,247 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:58] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:07:59,348 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:07:59] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:08:17,016 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:08:17] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:09:36,532 | INFO | __main__ | Starting full credit card analytics pipeline.
+2026-05-10 14:09:36,533 | INFO | data_ingestion | Using existing raw dataset at /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/raw/synthetic_credit_card_customers.csv
+2026-05-10 14:09:36,706 | INFO | data_ingestion | SQLite table credit_card_customers written to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/credit_card_customers.sqlite
+2026-05-10 14:09:36,731 | INFO | data_ingestion | Ingestion complete. Processed data saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/credit_card_customers_processed.csv
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Contacts_Count_12_mon has 1035 IQR outliers (10.22%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Avg_Open_To_Buy has 522 IQR outliers (5.15%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Total_Trans_Ct has 513 IQR outliers (5.07%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Total_Trans_Amt has 499 IQR outliers (4.93%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Credit_Limit has 483 IQR outliers (4.77%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Avg_Utilization_Ratio has 150 IQR outliers (1.48%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Total_Ct_Chng_Q4_Q1 has 76 IQR outliers (0.75%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Total_Amt_Chng_Q4_Q1 has 63 IQR outliers (0.62%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Customer_Age has 59 IQR outliers (0.58%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Months_on_book has 52 IQR outliers (0.51%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_1 has 41 IQR outliers (0.40%).
+2026-05-10 14:09:36,750 | INFO | data_quality | Outlier notice: Naive_Bayes_Classifier_Attrition_Flag_Card_Category_Contacts_Count_12_mon_Dependent_count_Education_Level_Months_Inactive_12_mon_2 has 41 IQR outliers (0.40%).
+2026-05-10 14:09:36,755 | INFO | data_quality | Data quality report saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/data_quality_report.html
+2026-05-10 14:09:36,911 | INFO | eda | Customer segments saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/data/processed/customer_segments.csv
+2026-05-10 14:09:37,778 | INFO | eda | EDA complete. Generated 4 plots.
+2026-05-10 14:09:37,916 | INFO | campaign_analysis | Campaign summary saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/campaign_performance_summary.csv
+2026-05-10 14:09:37,996 | INFO | opportunity_sizing | Opportunity sizing table saved to /Users/saneethsunkari/Desktop/plan/Questions/credit_card_analytics/reports/opportunity_sizing.csv
+2026-05-10 14:09:37,996 | INFO | __main__ | Full pipeline complete.
+2026-05-10 14:09:38,003 | INFO | dash.dash | Dash is running on http://127.0.0.1:8050/
+
+2026-05-10 14:09:38,007 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8050
+2026-05-10 14:09:38,007 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2026-05-10 14:09:52,007 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:09:52] "GET / HTTP/1.1" 200 -
+2026-05-10 14:09:52,137 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:09:52] "GET /_dash-layout HTTP/1.1" 200 -
+2026-05-10 14:09:52,138 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:09:52] "GET /_dash-dependencies HTTP/1.1" 200 -
+2026-05-10 14:09:53,454 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:09:53] "[36mGET /_dash-component-suites/dash/dcc/async-dropdown.js HTTP/1.1[0m" 304 -
+2026-05-10 14:09:53,718 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:09:53] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:09:53,738 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:09:53] "[36mGET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1[0m" 304 -
+2026-05-10 14:09:53,743 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:09:53] "[36mGET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1[0m" 304 -
+2026-05-10 14:11:25,163 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:25] "GET / HTTP/1.1" 200 -
+2026-05-10 14:11:35,683 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET / HTTP/1.1" 200 -
+2026-05-10 14:11:35,699 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/deps/polyfill@7.v2_18_2m1778436316.12.1.min.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,711 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/deps/react@16.v2_18_2m1778436316.14.0.min.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,711 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/deps/prop-types@15.v2_18_2m1778436316.8.1.min.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,711 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/deps/react-dom@16.v2_18_2m1778436316.14.0.min.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,711 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v2_18_2m1778436316.min.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,712 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.v2_14_3m1778436316.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,713 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/dcc/dash_core_components.v2_14_3m1778436316.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,722 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/html/dash_html_components.v2_0_20m1778436316.min.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,723 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/dash_table/bundle.v5_2_13m1778436316.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,757 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-layout HTTP/1.1" 200 -
+2026-05-10 14:11:35,757 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-dependencies HTTP/1.1" 200 -
+2026-05-10 14:11:35,758 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_favicon.ico?v=2.18.2 HTTP/1.1" 200 -
+2026-05-10 14:11:35,763 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/dcc/async-dropdown.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,849 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:11:35,856 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1" 200 -
+2026-05-10 14:11:35,859 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:35] "GET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1" 200 -
+2026-05-10 14:11:41,765 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:41] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:11:46,255 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:46] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:11:48,577 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:48] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:11:48,935 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:48] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:11:55,355 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:55] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:11:58,046 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:11:58] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:12:05,430 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:12:05] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:12:14,465 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:12:14] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:12:22,382 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:12:22] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:12:24,080 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:12:24] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:12:26,269 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:12:26] "POST /_dash-update-component HTTP/1.1" 200 -
+2026-05-10 14:12:53,481 | INFO | werkzeug | 127.0.0.1 - - [10/May/2026 14:12:53] "POST /_dash-update-component HTTP/1.1" 200 -

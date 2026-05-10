@@ -1,0 +1,11 @@
+metric,value
+targeting_rule,Top 25% by Total_Trans_Amt
+targeted_customers,2532
+control_customers,7595
+avg_pre_campaign_transaction_targeted,854.775154028436
+avg_post_campaign_transaction_targeted,955.8967101105844
+incremental_transaction_amount,256039.65999999997
+estimated_revenue_uplift,4608.56
+campaign_cost,12027.0
+estimated_net_profit,-7418.44
+estimated_roi,-0.6168154984617943

@@ -1,0 +1,5 @@
+Card_Category,customer_count,avg_utilization_ratio,balance_to_limit_ratio,avg_credit_limit
+Blue,9419,0.219,0.1829,9486.49
+Silver,555,0.173,0.1386,15078.2
+Gold,128,0.1338,0.1123,19916.71
+Platinum,25,0.1151,0.1036,22704.93

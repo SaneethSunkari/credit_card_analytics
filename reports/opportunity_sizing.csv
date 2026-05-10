@@ -1,0 +1,4 @@
+scenario,churn_reduction_pct,baseline_churned_customers,retained_customers,annual_revenue_impact,ltv_impact
+10% churn reduction,0.1,958,96,4253.57,12760.72
+20% churn reduction,0.2,958,192,8507.15,25521.45
+30% churn reduction,0.3,958,287,12716.42,38149.25

@@ -1,0 +1,101 @@
+CLIENTNUM,Attrition_Flag,Income_Category,Card_Category,Total_Trans_Amt,ltv_36mo_estimate
+700000380,Existing Customer,$80K - $120K,Blue,18484.0,998.14
+700001536,Existing Customer,$80K - $120K,Silver,18484.0,998.14
+700001537,Existing Customer,$60K - $80K,Blue,18484.0,998.14
+700001676,Existing Customer,$120K +,Silver,18484.0,998.14
+700001992,Existing Customer,Unknown,Blue,18484.0,998.14
+700002645,Existing Customer,$40K - $60K,Blue,18484.0,998.14
+700003716,Existing Customer,$60K - $80K,Blue,18484.0,998.14
+700003919,Existing Customer,Less than $40K,Platinum,18484.0,998.14
+700003966,Existing Customer,$80K - $120K,Gold,18484.0,998.14
+700006638,Existing Customer,$80K - $120K,Blue,18484.0,998.14
+700007214,Existing Customer,$120K +,Silver,18484.0,998.14
+700008635,Existing Customer,Unknown,Blue,18484.0,998.14
+700009668,Existing Customer,$60K - $80K,Blue,18484.0,998.14
+700002260,Existing Customer,$40K - $60K,Blue,18158.97,980.58
+700006571,Existing Customer,Unknown,Blue,17592.29,949.98
+700003840,Existing Customer,$80K - $120K,Silver,17472.72,943.53
+700002248,Existing Customer,$120K +,Blue,16991.1,917.52
+700007475,Existing Customer,Less than $40K,Blue,16654.55,899.35
+700006956,Existing Customer,$80K - $120K,Blue,16530.54,892.65
+700004812,Existing Customer,$120K +,Blue,16398.53,885.52
+700001743,Existing Customer,Less than $40K,Blue,16347.42,882.76
+700001107,Existing Customer,$40K - $60K,Blue,16345.81,882.67
+700004769,Existing Customer,$80K - $120K,Blue,16243.98,877.17
+700000309,Existing Customer,$120K +,Blue,16091.35,868.93
+700002020,Existing Customer,Less than $40K,Blue,16039.22,866.12
+700008367,Existing Customer,Less than $40K,Blue,15762.83,851.19
+700005324,Existing Customer,$40K - $60K,Platinum,15699.46,847.77
+700000171,Existing Customer,Unknown,Blue,15583.74,841.52
+700009125,Existing Customer,Less than $40K,Blue,15505.59,837.3
+700006568,Existing Customer,Less than $40K,Blue,15321.99,827.39
+700006784,Existing Customer,Unknown,Platinum,15320.45,827.3
+700005026,Existing Customer,Less than $40K,Blue,15294.75,825.92
+700005151,Existing Customer,$80K - $120K,Blue,15286.79,825.49
+700005849,Existing Customer,Less than $40K,Blue,15251.83,823.6
+700003858,Existing Customer,Unknown,Blue,15168.68,819.11
+700003109,Existing Customer,$40K - $60K,Silver,15154.51,818.34
+700002148,Existing Customer,Less than $40K,Blue,15150.3,818.12
+700008643,Existing Customer,Unknown,Gold,15048.22,812.6
+700008265,Existing Customer,Less than $40K,Silver,15039.87,812.15
+700008708,Existing Customer,$120K +,Blue,14978.22,808.82
+700005163,Existing Customer,$120K +,Blue,14940.81,806.8
+700000749,Existing Customer,$40K - $60K,Silver,14932.62,806.36
+700001375,Existing Customer,Unknown,Blue,14914.4,805.38
+700005239,Existing Customer,$120K +,Blue,14772.54,797.72
+700006426,Existing Customer,$80K - $120K,Silver,14759.02,796.99
+700002939,Existing Customer,Less than $40K,Blue,14743.58,796.15
+700009217,Existing Customer,Unknown,Blue,14588.82,787.8
+700010043,Existing Customer,$80K - $120K,Blue,14552.08,785.81
+700006458,Existing Customer,Less than $40K,Blue,14519.44,784.05
+700008782,Existing Customer,Less than $40K,Blue,14448.38,780.21
+700006270,Existing Customer,$120K +,Blue,14285.29,771.41
+700008093,Existing Customer,Unknown,Blue,14272.34,770.71
+700006003,Existing Customer,$40K - $60K,Blue,14223.23,768.05
+700007601,Existing Customer,$60K - $80K,Blue,14065.09,759.51
+700009274,Existing Customer,Less than $40K,Blue,13962.15,753.96
+700010018,Existing Customer,Less than $40K,Blue,13808.33,745.65
+700005286,Existing Customer,$80K - $120K,Blue,13792.93,744.82
+700008881,Existing Customer,Less than $40K,Blue,13764.88,743.3
+700005379,Existing Customer,$120K +,Silver,13752.11,742.61
+700005427,Existing Customer,$120K +,Blue,13749.39,742.47
+700008029,Existing Customer,$80K - $120K,Blue,13732.79,741.57
+700007450,Existing Customer,$40K - $60K,Blue,13714.28,740.57
+700007550,Existing Customer,$40K - $60K,Blue,13690.0,739.26
+700004614,Existing Customer,Less than $40K,Blue,13672.68,738.32
+700000518,Existing Customer,$40K - $60K,Blue,13633.59,736.21
+700001663,Existing Customer,$80K - $120K,Gold,13560.52,732.27
+700000983,Existing Customer,$80K - $120K,Blue,13517.42,729.94
+700000709,Existing Customer,Less than $40K,Blue,13453.65,726.5
+700000828,Existing Customer,$40K - $60K,Blue,13401.67,723.69
+700000151,Existing Customer,$80K - $120K,Blue,13364.91,721.71
+700000312,Existing Customer,Less than $40K,Blue,13343.79,720.56
+700002825,Existing Customer,$60K - $80K,Blue,13329.93,719.82
+700000260,Existing Customer,$80K - $120K,Blue,13224.79,714.14
+700005175,Existing Customer,Unknown,Blue,13215.62,713.64
+700008013,Existing Customer,$120K +,Blue,13191.34,712.33
+700003790,Existing Customer,$120K +,Blue,13181.33,711.79
+700007915,Existing Customer,Less than $40K,Blue,13164.29,710.87
+700001280,Existing Customer,Less than $40K,Blue,13134.23,709.25
+700003533,Existing Customer,$120K +,Blue,13112.94,708.1
+700002692,Existing Customer,$40K - $60K,Blue,13056.62,705.06
+700004685,Existing Customer,$40K - $60K,Blue,13025.26,703.36
+700009160,Existing Customer,Unknown,Blue,13016.81,702.91
+700002288,Existing Customer,$60K - $80K,Gold,12831.1,692.88
+700000521,Existing Customer,$40K - $60K,Silver,12825.18,692.56
+700007000,Existing Customer,$40K - $60K,Blue,12786.06,690.45
+700007209,Existing Customer,Less than $40K,Blue,12768.81,689.52
+700005186,Existing Customer,Less than $40K,Blue,12727.95,687.31
+700001353,Existing Customer,$80K - $120K,Blue,12714.46,686.58
+700009732,Existing Customer,$120K +,Blue,12698.54,685.72
+700008453,Existing Customer,$60K - $80K,Blue,12683.53,684.91
+700003604,Existing Customer,$40K - $60K,Blue,12638.24,682.46
+700000642,Existing Customer,Less than $40K,Silver,12616.41,681.29
+700007328,Existing Customer,$80K - $120K,Blue,12422.37,670.81
+700005938,Existing Customer,Less than $40K,Blue,12396.15,669.39
+700000230,Existing Customer,$80K - $120K,Blue,12385.95,668.84
+700000683,Existing Customer,$40K - $60K,Silver,12381.12,668.58
+700001502,Existing Customer,$40K - $60K,Blue,12377.72,668.4
+700005198,Existing Customer,Unknown,Blue,12364.56,667.69
+700008908,Existing Customer,Less than $40K,Blue,12311.99,664.85
+700004539,Existing Customer,$80K - $120K,Blue,12307.44,664.6

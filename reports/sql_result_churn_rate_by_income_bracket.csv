@@ -1,0 +1,7 @@
+Income_Category,customer_count,churned_customers,churn_rate_pct
+$80K - $120K,1532,158,10.31
+Unknown,1021,100,9.79
+$60K - $80K,1435,139,9.69
+$40K - $60K,1854,170,9.17
+Less than $40K,3529,323,9.15
+$120K +,756,68,8.99
